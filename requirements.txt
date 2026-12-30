@@ -1,5 +1,5 @@
 wfdb==4.3.1
-numpy
-pandas
-scipy
-matplotlib
+numpy==2.5.1
+pandas==3.1.2
+scipy==1.18.0
+matplotlib==3.11.0

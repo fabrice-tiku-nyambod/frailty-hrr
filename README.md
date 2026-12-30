@@ -16,7 +16,7 @@ This repo does **not** include the raw dataset (2.4GB, excluded via `.gitignore`
 Download it from PhysioNet and extract into `extracted/` at the repo root:
 
 ```
-https://physionet.org/content/wearable-exercises-frailty/1.0.0/
+https://physionet.org/content/wearable-exercise-frailty/1.0.0/
 ```
 
 After extraction, `extracted/wearable-based-signals-during-physical-exercises-from-patients-with-frailty-after-open-heart-surgery-1.0.0/`
@@ -30,7 +30,9 @@ pip install -r requirements.txt
 ```
 
 **R** (clinical data cleaning + statistical modeling): `readr`, `dplyr`, `tidyr`,
-`stringr`, `ggplot2`, `lme4`, `lmerTest`, `car`.
+`stringr`, `purrr`, `ggplot2`, `lme4`, `lmerTest`, `car`, `patchwork`, `ragg`.
+
+Tested with R 4.6.0 and Python 3.13.
 
 ## Pipeline order
 
