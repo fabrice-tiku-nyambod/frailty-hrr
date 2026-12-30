@@ -15,8 +15,6 @@ __pycache__/
 # Diagnostic/exploratory plots (regenerable from scripts; not tracked to keep repo lean)
 data_derived/*.png
 
-# Claude Code local session config (not project code)
-.claude/
 
 # Manuscript (submitted separately; this repo is code/data-pipeline only)
 manuscript_draft.md
