@@ -76,6 +76,10 @@ identical results; other systems may differ by floating-point rounding.
    `Rscript scripts_r/05_make_manuscript_figures.R data_derived data_derived figures_manuscript`
 12. `scripts_python/11_survey_ecg_amplitude.py` — descriptive amplitude survey of all ECG
    recordings → `data_derived/ecg_amplitude_survey.csv` (not used by any other step).
+13. `scripts_python/12_export_beats_and_movement.py`, then
+   `scripts_r/06_movement_and_bias.R` — post hoc check of whether elapsed time alone
+   explains the bias: relates movement in the first minute after the conventional onset
+   to the bias, adjusted for delay and test type.
 
 `scripts_python/_xqrs_subprocess_worker.py` is an internal helper invoked by
 `signal_utils.detect_rpeaks_with_timeout` as a real subprocess, so a hard timeout can

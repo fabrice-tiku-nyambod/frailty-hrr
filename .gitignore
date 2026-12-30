@@ -32,3 +32,4 @@ manuscript_plan.md
 # Regenerable manuscript figures and example traces
 figures_manuscript/
 data_derived/f3_*.csv
+data_derived/paired_*.csv
