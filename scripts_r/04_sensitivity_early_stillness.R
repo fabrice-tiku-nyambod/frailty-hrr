@@ -1,5 +1,5 @@
 ## 04_sensitivity_early_stillness.R
-## Post hoc check: repeats the timing, Bland-Altman and mixed-model analyses after excluding
+## Additional check: repeats the timing, Bland-Altman and mixed-model analyses after excluding
 ## 6MWT/VELO instances whose detected stillness falls within 60 s of the start of the test
 ## (n = 6; likely misdetections). Run from the repo root after 03_statistical_analysis.R.
 

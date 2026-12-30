@@ -68,7 +68,7 @@ identical results; other systems may differ by floating-point rounding.
    at runtime (not hand-typed).
 9. `scripts_python/10_movement_all_instances.py` — repeats the movement check across all
    164 timed instances, including the 15 in which confirmed onset came first.
-10. `scripts_r/04_sensitivity_early_stillness.R` — post hoc check that excludes six
+10. `scripts_r/04_sensitivity_early_stillness.R` — additional check that excludes six
    6MWT/VELO instances with stillness detected near the start of the test.
 11. `scripts_python/09_export_example_traces.py`, then
    `scripts_r/05_make_manuscript_figures.R` — manuscript Figures 1-4 (also needs the R
@@ -77,7 +77,7 @@ identical results; other systems may differ by floating-point rounding.
 12. `scripts_python/11_survey_ecg_amplitude.py` — descriptive amplitude survey of all ECG
    recordings → `data_derived/ecg_amplitude_survey.csv` (not used by any other step).
 13. `scripts_python/12_export_beats_and_movement.py`, then
-   `scripts_r/06_movement_and_bias.R` — post hoc check of whether elapsed time alone
+   `scripts_r/06_movement_and_bias.R` — additional check of whether elapsed time alone
    explains the bias: relates movement in the first minute after the conventional onset
    to the bias, adjusted for delay and test type.
 

@@ -1,5 +1,5 @@
 ## 06_movement_and_bias.R
-## Post hoc check: is the timing bias explained by elapsed time alone? Relates bias to movement in the
+## Additional check: is the timing bias explained by elapsed time alone? Relates bias to movement in the
 ## first minute after conventional onset at a given delay, and compares heart rate slopes 30 s before
 ## and after confirmed stillness. Run from the repo root after scripts_python/12_export_beats_and_movement.py.
 suppressPackageStartupMessages({library(readr);library(dplyr);library(stringr);library(lmerTest)})
