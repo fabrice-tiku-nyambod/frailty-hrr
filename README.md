@@ -32,7 +32,8 @@ pip install -r requirements.txt
 **R** (clinical data cleaning + statistical modeling): `readr`, `dplyr`, `tidyr`,
 `stringr`, `purrr`, `ggplot2`, `lme4`, `lmerTest`, `car`, `patchwork`, `ragg`.
 
-Tested with R 4.6.0 and Python 3.13.
+Tested on Windows 11 with R 4.6.0 and Python 3.13. Three full runs from the raw data gave
+identical results; other systems may differ by floating-point rounding.
 
 ## Pipeline order
 
@@ -73,6 +74,8 @@ Tested with R 4.6.0 and Python 3.13.
    `scripts_r/05_make_manuscript_figures.R` — manuscript Figures 1-4 (also needs the R
    packages `patchwork` and `ragg`):
    `Rscript scripts_r/05_make_manuscript_figures.R data_derived data_derived figures_manuscript`
+12. `scripts_python/11_survey_ecg_amplitude.py` — descriptive amplitude survey of all ECG
+   recordings → `data_derived/ecg_amplitude_survey.csv` (not used by any other step).
 
 `scripts_python/_xqrs_subprocess_worker.py` is an internal helper invoked by
 `signal_utils.detect_rpeaks_with_timeout` as a real subprocess, so a hard timeout can
