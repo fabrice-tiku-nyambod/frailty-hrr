@@ -1,0 +1,36 @@
+# Raw dataset (2.4GB, publicly available on PhysioNet -- not for git)
+extracted/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+
+# Diagnostic/exploratory plots (regenerable from scripts; not tracked to keep repo lean)
+data_derived/*.png
+
+# Claude Code local session config (not project code)
+.claude/
+
+# Manuscript (submitted separately; this repo is code/data-pipeline only)
+manuscript_draft.md
+manuscript_draft.docx
+manuscript_draft.pdf
+manuscript_draft (AutoRecovered).docx
+Manuscript_Plan_Plain_Text.docx
+manuscript_methods_draft.md
+manuscript_plan.md
+
+# Word lock/temp files
+~$*
+*.tmp
+
+# Regenerable manuscript figures and example traces
+figures_manuscript/
+data_derived/f3_*.csv

@@ -7,10 +7,8 @@ instead of trusting protocol/annotation timing, and quantifies the resulting bia
 heart rate recovery (HRR) measurement, then examines whether the corrected measure
 varies with frailty severity and clinical covariates.
 
-See `manuscript_plan.md` for the full research plan (objectives, hypotheses, statistical
-plan) and `manuscript_methods_draft.md` for the consolidated Methods writeup including
-pipeline validation findings and disclosed limitations. The manuscript itself is
-submitted separately and is not part of this repository.
+The manuscript itself is submitted separately and is not part of this repository.
+In the scripts, "naive" timing is the "conventional" (protocol-timed) estimate of the paper.
 
 ## Data
 
@@ -65,6 +63,14 @@ pip install -r requirements.txt
 8. `scripts_python/06_make_flow_diagram.py` — CONSORT-style participant/test-instance
    exclusion flow diagram, with every count re-derived from `hrr_features_all.csv`
    at runtime (not hand-typed).
+9. `scripts_python/10_movement_all_instances.py` — repeats the movement check across all
+   164 timed instances, including the 15 in which confirmed onset came first.
+10. `scripts_r/04_sensitivity_early_stillness.R` — post hoc check that excludes six
+   6MWT/VELO instances with stillness detected near the start of the test.
+11. `scripts_python/09_export_example_traces.py`, then
+   `scripts_r/05_make_manuscript_figures.R` — manuscript Figures 1-4 (also needs the R
+   packages `patchwork` and `ragg`):
+   `Rscript scripts_r/05_make_manuscript_figures.R data_derived data_derived figures_manuscript`
 
 `scripts_python/_xqrs_subprocess_worker.py` is an internal helper invoked by
 `signal_utils.detect_rpeaks_with_timeout` as a real subprocess, so a hard timeout can
